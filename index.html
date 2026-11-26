@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>کافه نیرو | منوی کافه</title>
+<title>Day One Cafe | منو</title>
 
 <style>
 * {
@@ -14,77 +15,110 @@
 
 body {
     font-family: Tahoma, Arial, sans-serif;
-    background: #f5f0e8;
+    background: #f5efe6;
     color: #38271d;
+    padding-bottom: 30px;
 }
 
 header {
-    background: linear-gradient(135deg, #2c1b13, #70472e);
-    color: white;
+    background: linear-gradient(145deg, #20150f, #69452f);
+    color: #fff3e5;
     text-align: center;
-    padding: 35px 15px;
-    border-radius: 0 0 28px 28px;
+    padding: 38px 15px 32px;
+    border-radius: 0 0 32px 32px;
 }
 
 .logo {
-    font-size: 42px;
-    margin-bottom: 10px;
+    font-size: 45px;
+    margin-bottom: 12px;
 }
 
 header h1 {
-    font-size: 28px;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 2px;
+    direction: ltr;
     margin-bottom: 10px;
 }
 
 header p {
-    color: #e8d4c2;
+    font-size: 13px;
+    color: #e0c9b1;
+}
+
+.subtitle {
+    margin-top: 18px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    direction: ltr;
+    color: #c9a783;
 }
 
 .categories {
     display: flex;
-    gap: 10px;
+    gap: 9px;
     overflow-x: auto;
-    padding: 18px 12px;
-    background: white;
+    padding: 18px 14px;
+    background: #fffaf4;
+    scrollbar-width: none;
+}
+
+.categories::-webkit-scrollbar {
+    display: none;
 }
 
 .category {
     flex-shrink: 0;
-    border: none;
+    border: 1px solid #e4d4c3;
     border-radius: 25px;
     padding: 11px 17px;
-    background: #eee4d9;
-    color: #5b3824;
-    font-size: 14px;
+    background: #fffaf4;
+    color: #65452f;
+    font-family: inherit;
+    font-size: 13px;
     cursor: pointer;
 }
 
 .category.active {
-    background: #5b3824;
+    background: #513522;
     color: white;
+    border-color: #513522;
 }
 
-h2 {
-    padding: 24px 15px 14px;
-    color: #5b3824;
+.section-title {
+    padding: 25px 18px 14px;
+    color: #513522;
     font-size: 21px;
 }
 
 .menu {
     max-width: 650px;
     margin: auto;
-    padding: 0 15px 25px;
+    padding: 0 14px;
 }
 
 .food {
     display: flex;
-    gap: 15px;
     align-items: center;
-    background: white;
-    padding: 15px;
-    margin-bottom: 14px;
-    border-radius: 18px;
-    box-shadow: 0 3px 12px #0000000d;
+    gap: 15px;
+    background: #fffaf4;
+    border: 1px solid #eee1d3;
+    border-radius: 20px;
+    padding: 16px;
+    margin-bottom: 13px;
+    box-shadow: 0 4px 14px #38271d08;
+}
+
+.food-icon {
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+    border-radius: 17px;
+    background: #eee1d3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
 }
 
 .food-info {
@@ -99,27 +133,54 @@ h2 {
 
 .food-description {
     font-size: 12px;
+    color: #8b7a6b;
     line-height: 1.9;
-    color: #81766e;
     margin-bottom: 8px;
 }
 
 .price {
-    color: #82532f;
+    color: #795334;
+    font-size: 14px;
     font-weight: bold;
 }
 
-footer {
-    background: #2c1b13;
-    color: #e8d4c2;
-    text-align: center;
-    padding: 25px;
-    font-size: 13px;
+.badge {
+    display: inline-block;
+    font-size: 10px;
+    color: #9a6a3d;
+    background: #f3e5d4;
+    border-radius: 12px;
+    padding: 4px 8px;
+    margin-bottom: 7px;
 }
 
-@media (max-width: 400px) {
+footer {
+    text-align: center;
+    margin-top: 35px;
+    padding: 25px 15px;
+    color: #8b7a6b;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer strong {
+    display: block;
+    color: #513522;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    direction: ltr;
+}
+
+@media (max-width: 380px) {
     .food {
+        gap: 11px;
         padding: 12px;
+    }
+
+    .food-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 29px;
     }
 
     .food-name {
@@ -133,90 +194,122 @@ footer {
 
 <header>
     <div class="logo">☕</div>
-    <h1>کافه نیرو</h1>
-    <p>طعم خوب، حال خوب</p>
+    <h1>Day One</h1>
+    <p>کافه دی وان</p>
+    <div class="subtitle">COFFEE • BREAKFAST • GOOD VIBES</div>
 </header>
 
 <nav class="categories">
     <button class="category active" data-category="all">همه</button>
-    <button class="category" data-category="coffee">قهوه و اسپرسو</button>
+    <button class="category" data-category="espresso">اسپرسو</button>
+    <button class="category" data-category="coffee">قهوه</button>
     <button class="category" data-category="hot">نوشیدنی گرم</button>
     <button class="category" data-category="cold">نوشیدنی سرد</button>
-    <button class="category" data-category="food">صبحانه</button>
+    <button class="category" data-category="breakfast">صبحانه</button>
 </nav>
 
-<h2>منوی کافه</h2>
+<h2 class="section-title">منوی Day One</h2>
 
 <main class="menu">
 
-    <section class="food" data-category="coffee">
+    <article class="food" data-category="espresso">
+        <div class="food-icon">☕</div>
         <div class="food-info">
             <div class="food-name">اسپرسو</div>
-            <div class="food-description">یک شات قهوه غلیظ با عطر و طعم قوی</div>
+            <div class="food-description">یک شات اسپرسو با عطر و طعم غلیظ</div>
             <div class="price">۷۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="coffee">
+    <article class="food" data-category="espresso">
+        <div class="food-icon">☕</div>
         <div class="food-info">
             <div class="food-name">اسپرسو دبل</div>
             <div class="food-description">دو شات اسپرسو برای دوست‌داران قهوه قوی</div>
             <div class="price">۱۱۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="coffee">
+    <article class="food" data-category="coffee">
+        <div class="food-icon">🖤</div>
         <div class="food-info">
             <div class="food-name">آمریکانو</div>
-            <div class="food-description">اسپرسو همراه با آب داغ</div>
+            <div class="food-description">اسپرسو و آب داغ با طعمی متعادل</div>
             <div class="price">۹۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="hot">
+    <article class="food" data-category="hot">
+        <div class="food-icon">🥛</div>
         <div class="food-info">
             <div class="food-name">کاپوچینو</div>
-            <div class="food-description">اسپرسو، شیر بخار داده شده و فوم شیر</div>
+            <div class="food-description">اسپرسو، شیر گرم و فوم لطیف</div>
             <div class="price">۱۳۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="hot">
+    <article class="food" data-category="hot">
+        <div class="food-icon">🤎</div>
         <div class="food-info">
             <div class="food-name">لاته</div>
-            <div class="food-description">اسپرسو با شیر گرم و فوم لطیف</div>
+            <div class="food-description">اسپرسو با شیر بخار داده شده</div>
             <div class="price">۱۴۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="cold">
+    <article class="food" data-category="hot">
+        <div class="food-icon">🍫</div>
         <div class="food-info">
-            <div class="food-name">آیس کافی</div>
-            <div class="food-description">قهوه سرد و خنک، مناسب روزهای گرم</div>
-            <div class="price">۱۴۰٬۰۰۰ تومان</div>
+            <div class="food-name">هات چاکلت</div>
+            <div class="food-description">شکلات داغ و شیر گرم</div>
+            <div class="price">۱۳۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="food">
+    <article class="food" data-category="cold">
+        <div class="food-icon">🧊</div>
         <div class="food-info">
-            <div class="food-name">املت نیرو</div>
-            <div class="food-description">املت مخصوص کافه نیرو با تخم‌مرغ، گوجه و ترکیبات ویژه</div>
-            <div class="price">۱۸۰٬۰۰۰ تومان</div>
+            <div class="food-name">آیس آمریکانو</div>
+            <div class="food-description">اسپرسو، آب سرد و یخ</div>
+            <div class="price">۱۰۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
 
-    <section class="food" data-category="food">
+    <article class="food" data-category="cold">
+        <div class="food-icon">🥤</div>
         <div class="food-info">
-            <div class="food-name">املت کلاسیک</div>
-            <div class="food-description">تخم‌مرغ، گوجه تازه و ادویه مخصوص</div>
+            <div class="food-name">آیس لاته</div>
+            <div class="food-description">اسپرسو، شیر سرد و یخ</div>
             <div class="price">۱۵۰٬۰۰۰ تومان</div>
         </div>
-    </section>
+    </article>
+
+    <article class="food" data-category="breakfast">
+        <div class="food-icon">🍳</div>
+        <div class="food-info">
+            <span class="badge">پیشنهاد ویژه کافه</span>
+            <div class="food-name">املت نیرو</div>
+            <div class="food-description">املت مخصوص Day One با تخم‌مرغ، گوجه و ترکیبات ویژه</div>
+            <div class="price">۱۸۰٬۰۰۰ تومان</div>
+        </div>
+    </article>
+
+    <article class="food" data-category="breakfast">
+        <div class="food-icon">🍅</div>
+        <div class="food-info">
+            <div class="food-name">املت کلاسیک</div>
+            <div class="food-description">تخم‌مرغ، گوجه تازه و ادویه</div>
+            <div class="price">۱۵۰٬۰۰۰ تومان</div>
+        </div>
+    </article>
 
 </main>
 
 <footer>
-    کافه نیرو | از انتخاب شما سپاسگزاریم
+    <strong>Day One</strong>
+    روزت را با یک قهوه خوب شروع کن ☕
+    <br>
+    از انتخاب شما سپاسگزاریم
 </footer>
 
 <script>
@@ -227,15 +320,18 @@ buttons.forEach(button => {
     button.addEventListener("click", () => {
         const category = button.dataset.category;
 
-        buttons.forEach(item => item.classList.remove("active"));
+        buttons.forEach(item => {
+            item.classList.remove("active");
+        });
+
         button.classList.add("active");
 
         foods.forEach(food => {
-            food.style.display =
+            const show =
                 category === "all" ||
-                food.dataset.category === category
-                ? "flex"
-                : "none";
+                food.dataset.category === category;
+
+            food.style.display = show ? "flex" : "none";
         });
     });
 });
