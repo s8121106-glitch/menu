@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کافه نیرو | منوی کافه</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f5f0e8;
+    color: #38271d;
+}
+
+header {
+    background: linear-gradient(135deg, #2c1b13, #70472e);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 0 0 28px 28px;
+}
+
+.logo {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #e8d4c2;
+}
+
+.categories {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 18px 12px;
+    background: white;
+}
+
+.category {
+    flex-shrink: 0;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 17px;
+    background: #eee4d9;
+    color: #5b3824;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.category.active {
+    background: #5b3824;
+    color: white;
+}
+
+h2 {
+    padding: 24px 15px 14px;
+    color: #5b3824;
+    font-size: 21px;
+}
+
+.menu {
+    max-width: 650px;
+    margin: auto;
+    padding: 0 15px 25px;
+}
+
+.food {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    margin-bottom: 14px;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.food-info {
+    flex: 1;
+}
+
+.food-name {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.food-description {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #81766e;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #82532f;
+    font-weight: bold;
+}
+
+footer {
+    background: #2c1b13;
+    color: #e8d4c2;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 400px) {
+    .food {
+        padding: 12px;
+    }
+
+    .food-name {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">☕</div>
+    <h1>کافه نیرو</h1>
+    <p>طعم خوب، حال خوب</p>
+</header>
+
+<nav class="categories">
+    <button class="category active" data-category="all">همه</button>
+    <button class="category" data-category="coffee">قهوه و اسپرسو</button>
+    <button class="category" data-category="hot">نوشیدنی گرم</button>
+    <button class="category" data-category="cold">نوشیدنی سرد</button>
+    <button class="category" data-category="food">صبحانه</button>
+</nav>
+
+<h2>منوی کافه</h2>
+
+<main class="menu">
+
+    <section class="food" data-category="coffee">
+        <div class="food-info">
+            <div class="food-name">اسپرسو</div>
+            <div class="food-description">یک شات قهوه غلیظ با عطر و طعم قوی</div>
+            <div class="price">۷۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="coffee">
+        <div class="food-info">
+            <div class="food-name">اسپرسو دبل</div>
+            <div class="food-description">دو شات اسپرسو برای دوست‌داران قهوه قوی</div>
+            <div class="price">۱۱۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="coffee">
+        <div class="food-info">
+            <div class="food-name">آمریکانو</div>
+            <div class="food-description">اسپرسو همراه با آب داغ</div>
+            <div class="price">۹۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="hot">
+        <div class="food-info">
+            <div class="food-name">کاپوچینو</div>
+            <div class="food-description">اسپرسو، شیر بخار داده شده و فوم شیر</div>
+            <div class="price">۱۳۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="hot">
+        <div class="food-info">
+            <div class="food-name">لاته</div>
+            <div class="food-description">اسپرسو با شیر گرم و فوم لطیف</div>
+            <div class="price">۱۴۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="cold">
+        <div class="food-info">
+            <div class="food-name">آیس کافی</div>
+            <div class="food-description">قهوه سرد و خنک، مناسب روزهای گرم</div>
+            <div class="price">۱۴۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="food">
+        <div class="food-info">
+            <div class="food-name">املت نیرو</div>
+            <div class="food-description">املت مخصوص کافه نیرو با تخم‌مرغ، گوجه و ترکیبات ویژه</div>
+            <div class="price">۱۸۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+    <section class="food" data-category="food">
+        <div class="food-info">
+            <div class="food-name">املت کلاسیک</div>
+            <div class="food-description">تخم‌مرغ، گوجه تازه و ادویه مخصوص</div>
+            <div class="price">۱۵۰٬۰۰۰ تومان</div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    کافه نیرو | از انتخاب شما سپاسگزاریم
+</footer>
+
+<script>
+const buttons = document.querySelectorAll(".category");
+const foods = document.querySelectorAll(".food");
+
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+        const category = button.dataset.category;
+
+        buttons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        foods.forEach(food => {
+            food.style.display =
+                category === "all" ||
+                food.dataset.category === category
+                ? "flex"
+                : "none";
+        });
+    });
+});
+</script>
+
+</body>
+</html>
